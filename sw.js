@@ -1,7 +1,7 @@
 // Service worker do app Falas Cruzadas: rede primeiro (diálogo novo aparece assim
 // que é publicado) e cópia em cache para abrir sem internet. O conteúdo continua
 // cifrado no cache; a chave fica só no aparelho (localStorage).
-const CACHE = "falas-v2";
+const CACHE = "falas-v3";
 const ARQUIVOS = [
   "./",
   "./index.html",
